@@ -21,9 +21,6 @@ jobs:
           java-version: '21'
           cache: 'gradle'
 
-      - name: Setup Android SDK, NDK 28, and CMake 3.22.1
-        uses: android-actions/setup-android@v3
-
       - name: Install Android NDK 28.0.13004108 and CMake 3.22.1
         run: |
           yes | sdkmanager --licenses > /dev/null || true
