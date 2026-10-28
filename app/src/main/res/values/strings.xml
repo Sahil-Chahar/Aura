@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Aura</string>
+    <string name="assistant_service_label">Aura On-Device Assistant</string>
+    <string name="recognition_service_label">Aura Whistle Speech Recognition</string>
+    <string name="qs_tile_label">Ask Aura</string>
+    <string name="quick_settings_tile_label">Ask Aura</string>
+    <string name="notification_channel_downloads">Aura Model Downloads</string>
+    <string name="widget_label">Aura Assistant</string>
+    <string name="shortcut_voice_short">Ask Aura</string>
+    <string name="shortcut_voice_long">Speak to Aura Assistant</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_hub">Model Hub</string>
+    <string name="nav_playground">Playground</string>
+    <string name="nav_settings">Settings</string>
+    <string name="starter_pack_title">One-Tap Starter Pack</string>
+    <string name="starter_pack_subtitle">Download Needle 3 (~29 MB) + Whistle (~17 MB) for instant offline speech &amp; 17 device actions.</string>
+    <string name="make_aura_assistant_title">Make Aura Your Default Assistant</string>
+    <string name="make_aura_assistant_desc">Long-press the power button from any screen to summon Aura. Replaces Gemini or Bixby on that gesture and can be reversed anytime in Android Settings.</string>
+    <string name="chat_input_placeholder">Message Aura or ask to run a tool…</string>
+    <string name="overlay_listening">Listening…</string>
+    <string name="overlay_thinking">Processing on-device…</string>
+    <string name="overlay_open_in_chat">Open in Chat</string>
+    <string name="wipe_all_data">Wipe All Local Data</string>
+</resources>

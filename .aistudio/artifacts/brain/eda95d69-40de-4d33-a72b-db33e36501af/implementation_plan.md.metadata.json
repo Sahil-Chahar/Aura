@@ -1,0 +1,6 @@
+{
+  "summary":  "Comprehensive architectural and milestone implementation plan for Aura (com.aura.assistant), an on-device Android voice assistant and chatbot powered by Whistle (speech-to-text), Needle 3 (tool calling & structured extraction), and llama.cpp (GGUF open conversation), complete with a Siri-style overlay, 17 device tools, and a Hugging Face Model Hub.",
+  "updatedAt":  "2026-10-27T16:45:17.568713583Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

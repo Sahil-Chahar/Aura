@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="180dp"
+    android:viewportWidth="360"
+    android:viewportHeight="180">
+    <path android:pathData="M0,0h360v180h-360z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="360"
+                android:endY="180"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0B0D13" />
+                <item android:offset="0.5" android:color="#151B2B" />
+                <item android:offset="1.0" android:color="#0E1320" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Glowing wave rings -->
+    <path
+        android:fillColor="#1A00E5FF"
+        android:pathData="M180,90m-75,0a75,75 0 1,0 150,0a75,75 0 1,0 -150,0" />
+    <path
+        android:fillColor="#267C4DFF"
+        android:pathData="M180,90m-52,0a52,52 0 1,0 104,0a52,52 0 1,0 -104,0" />
+    <path
+        android:fillColor="#33FF4081"
+        android:pathData="M180,90m-32,0a32,32 0 1,0 64,0a32,32 0 1,0 -64,0" />
+    <!-- Flowing waveform lines -->
+    <path
+        android:strokeColor="#5CE1E6"
+        android:strokeWidth="2.5"
+        android:pathData="M20,90 Q60,40 100,90 T180,90 T260,90 T340,90" />
+    <path
+        android:strokeColor="#B388FF"
+        android:strokeWidth="2"
+        android:pathData="M20,90 Q60,130 100,90 T180,90 T260,90 T340,90" />
+    <!-- Center equalizer bars -->
+    <path android:fillColor="#5CE1E6" android:pathData="M177,58h6v64h-6z" />
+    <path android:fillColor="#B388FF" android:pathData="M163,68h5v44h-5z" />
+    <path android:fillColor="#B388FF" android:pathData="M192,68h5v44h-5z" />
+    <path android:fillColor="#FF4081" android:pathData="M150,78h4v24h-4z" />
+    <path android:fillColor="#FF4081" android:pathData="M206,78h4v24h-4z" />
+</vector>

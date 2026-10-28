@@ -1,0 +1,6 @@
+{
+  "name": "Aura",
+  "description": "Fully on-device Android voice assistant and local LLM chatbot powered by Whistle, Needle 3, and llama.cpp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
